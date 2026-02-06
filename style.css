@@ -1,0 +1,89 @@
+/* GLOBAL STYLES */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #121212; /* Very dark grey background */
+    color: #e0e0e0; /* Off-white text for readability */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* CARD CONTAINER */
+.persona-card {
+    background: #1e1e1e; /* Slightly lighter card background */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 240, 255, 0.15); /* Electric Blue Glow */
+    max-width: 700px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+/* IMAGE STYLING */
+img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00f0ff; /* Electric Blue border */
+    margin-bottom: 20px;
+}
+
+/* TYPOGRAPHY */
+h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #00f0ff; /* Electric Blue Accent */
+    font-family: 'Roboto Mono', monospace; /* Tech font for job title */
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.bio {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #b0b0b0;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #333;
+}
+
+/* COLUMNS LAYOUT (Flexbox) */
+.details {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    gap: 40px;
+}
+
+.column {
+    width: 48%;
+}
+
+/* LIST STYLING */
+h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #00f0ff; /* Electric Blue underline */
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+    font-size: 14px;
+}
